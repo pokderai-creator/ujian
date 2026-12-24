@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Kehadiran PSSGM Muhibbah KSR",
+  "short_name": "Kehadiran KSR",
+  "description": "Sistem Kehadiran Pesilat PSSGM Muhibbah KSR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f5f9",
+  "theme_color": "#102b50",
+  "icons": [
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjj9tb4Et9aROrwAdNaPa3xp1RONFgHpunZFCKBCOKBiAN51fbxDUIT2bBbKgjWC0Ti1KB9RIzDh1IhMUUrLUBBXN3CjUKYTySLSjjyK7NLwP61gy-YU-gHRDK45BnJejT4WBP961MEIQc/?imgmax=800",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

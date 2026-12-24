@@ -1,0 +1,17 @@
+PWA KEHADIRAN PSSGM MUHIBBAH KSR
+
+Muat naik fail index.html, manifest.webmanifest dan service-worker.js ke ROOT repositori:
+pokderai-creator/ujian
+
+Logo yang digunakan:
+https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjj9tb4Et9aROrwAdNaPa3xp1RONFgHpunZFCKBCOKBiAN51fbxDUIT2bBbKgjWC0Ti1KB9RIzDh1IhMUUrLUBBXN3CjUKYTySLSjjyK7NLwP61gy-YU-gHRDK45BnJejT4WBP961MEIQc/?imgmax=800
+
+Pautan sistem kehadiran:
+https://script.google.com/macros/s/AKfycbzMS3oeEpH_3gYuzot4NbTyH5jqVqLJg_X1sd8o3_589h9g0wVaYxTvtgIaIZDMVhk/exec
+
+PENTING:
+Versi ini menggunakan URL gambar luaran yang diberi sebagai logo halaman dan ikon manifest/apple-touch-icon.
+Sesetengah telefon/pelayar mungkin tidak menerima ikon luaran daripada domain lain untuk pemasangan.
+Jika ikon tidak muncul dengan betul, cara paling stabil ialah muat turun imej dan letakkan salinan PNG dalam repositori GitHub,
+kemudian tukar pautan ikon kepada fail tempatan.
+Jangan ubah projek Google Apps Script atau Google Sheets.
